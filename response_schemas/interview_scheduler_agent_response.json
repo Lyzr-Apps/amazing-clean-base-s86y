@@ -1,0 +1,52 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "699ed120b607fe5f33a8a0b0",
+  "description": "Finds available time slots, creates calendar events, and sends interview invitations and follow-up reminders to both candidates and interviewers via Gmail and Google Calendar.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "candidate_email": "string",
+        "interviewer_email": "string",
+        "date": "string",
+        "time": "string",
+        "duration_minutes": "number",
+        "calendar_event_link": "string",
+        "status": "string"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "string",
+        "subject": "string",
+        "status": "string"
+      }
+    ],
+    "scheduling_summary": "string"
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "candidate_email": "sample string",
+        "interviewer_email": "sample string",
+        "date": "sample string",
+        "time": "sample string",
+        "duration_minutes": 0,
+        "calendar_event_link": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "sample string",
+        "subject": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "scheduling_summary": "sample string"
+  }
+}

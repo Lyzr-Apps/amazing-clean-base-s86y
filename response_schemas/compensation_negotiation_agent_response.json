@@ -1,0 +1,78 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699ed0ce86db8df09a1d9ad9",
+  "description": "Manages salary negotiation strategy within defined budget constraints and candidate expectations. Generates negotiation talking points, counter-offer recommendations, and final package summaries.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_offer": {
+      "base_salary": "number",
+      "equity": "string",
+      "benefits": [
+        "string"
+      ],
+      "total_compensation": "number",
+      "justification": "string"
+    },
+    "talking_points": [
+      "string"
+    ],
+    "counter_offer_scenarios": [
+      {
+        "scenario": "string",
+        "base_salary": "number",
+        "total_compensation": "number",
+        "pros": [
+          "string"
+        ],
+        "cons": [
+          "string"
+        ]
+      }
+    ],
+    "final_package": {
+      "base_salary": "number",
+      "equity": "string",
+      "benefits_summary": "string",
+      "total_value": "number",
+      "acceptance_likelihood": "string"
+    },
+    "negotiation_summary": "string"
+  },
+  "example_response": {
+    "recommended_offer": {
+      "base_salary": 0,
+      "equity": "sample string",
+      "benefits": [
+        "sample string"
+      ],
+      "total_compensation": 0,
+      "justification": "sample string"
+    },
+    "talking_points": [
+      "sample string"
+    ],
+    "counter_offer_scenarios": [
+      {
+        "scenario": "sample string",
+        "base_salary": 0,
+        "total_compensation": 0,
+        "pros": [
+          "sample string"
+        ],
+        "cons": [
+          "sample string"
+        ]
+      }
+    ],
+    "final_package": {
+      "base_salary": 0,
+      "equity": "sample string",
+      "benefits_summary": "sample string",
+      "total_value": 0,
+      "acceptance_likelihood": "sample string"
+    },
+    "negotiation_summary": "sample string"
+  }
+}

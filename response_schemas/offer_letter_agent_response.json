@@ -1,0 +1,56 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "699ed121e3d7ae747747a88a",
+  "description": "Drafts personalized offer letters based on finalized compensation packages, role details, and company templates. Sends approved offers to candidates via Gmail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "offer_letter": {
+      "candidate_name": "string",
+      "position_title": "string",
+      "department": "string",
+      "start_date": "string",
+      "letter_content": "string",
+      "compensation_summary": {
+        "base_salary": "number",
+        "equity": "string",
+        "benefits": [
+          "string"
+        ],
+        "total_compensation": "number"
+      },
+      "acceptance_deadline": "string"
+    },
+    "email_status": {
+      "sent": "boolean",
+      "recipient_email": "string",
+      "sent_at": "string",
+      "message": "string"
+    }
+  },
+  "example_response": {
+    "offer_letter": {
+      "candidate_name": "sample string",
+      "position_title": "sample string",
+      "department": "sample string",
+      "start_date": "sample string",
+      "letter_content": "sample string",
+      "compensation_summary": {
+        "base_salary": 0,
+        "equity": "sample string",
+        "benefits": [
+          "sample string"
+        ],
+        "total_compensation": 0
+      },
+      "acceptance_deadline": "sample string"
+    },
+    "email_status": {
+      "sent": false,
+      "recipient_email": "sample string",
+      "sent_at": "sample string",
+      "message": "sample string"
+    }
+  }
+}

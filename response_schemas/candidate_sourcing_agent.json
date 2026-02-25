@@ -1,0 +1,23 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "699ed0cd86db8df09a1d9ad3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "candidates": [
+      {
+        "name": "string",
+        "current_title": "string",
+        "company": "string",
+        "years_of_experience": "number",
+        "key_skills": ["string"],
+        "experience_summary": "string",
+        "source_platform": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "total_found": "number",
+    "search_summary": "string"
+  }
+}

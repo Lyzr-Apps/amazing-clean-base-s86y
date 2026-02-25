@@ -1,0 +1,29 @@
+{
+  "agent_name": "Offer Letter Agent",
+  "agent_id": "699ed121e3d7ae747747a88a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "offer_letter": {
+      "candidate_name": "string",
+      "position_title": "string",
+      "department": "string",
+      "start_date": "string",
+      "letter_content": "string",
+      "compensation_summary": {
+        "base_salary": "number",
+        "equity": "string",
+        "benefits": ["string"],
+        "total_compensation": "number"
+      },
+      "acceptance_deadline": "string"
+    },
+    "email_status": {
+      "sent": "boolean",
+      "recipient_email": "string",
+      "sent_at": "string",
+      "message": "string"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699ed1013021a6916fee52aa",
+  "description": "Generates role-specific screening questions, evaluates candidate responses, and produces structured suitability assessments with strengths, gaps, and recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "screening_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "category": "string",
+        "expected_competency": "string"
+      }
+    ],
+    "evaluations": [
+      {
+        "candidate_name": "string",
+        "overall_score": "number",
+        "strengths": [
+          "string"
+        ],
+        "gaps": [
+          "string"
+        ],
+        "competency_scores": {
+          "technical_skills": "number",
+          "communication": "number",
+          "problem_solving": "number",
+          "leadership": "number",
+          "cultural_fit": "number"
+        },
+        "recommendation": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "screening_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "category": "sample string",
+        "expected_competency": "sample string"
+      }
+    ],
+    "evaluations": [
+      {
+        "candidate_name": "sample string",
+        "overall_score": 0,
+        "strengths": [
+          "sample string"
+        ],
+        "gaps": [
+          "sample string"
+        ],
+        "competency_scores": {
+          "technical_skills": 0,
+          "communication": 0,
+          "problem_solving": 0,
+          "leadership": 0,
+          "cultural_fit": 0
+        },
+        "recommendation": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

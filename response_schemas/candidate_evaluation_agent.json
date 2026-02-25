@@ -1,0 +1,34 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699ed1013021a6916fee52aa",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "screening_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "category": "string",
+        "expected_competency": "string"
+      }
+    ],
+    "evaluations": [
+      {
+        "candidate_name": "string",
+        "overall_score": "number",
+        "strengths": ["string"],
+        "gaps": ["string"],
+        "competency_scores": {
+          "technical_skills": "number",
+          "communication": "number",
+          "problem_solving": "number",
+          "leadership": "number",
+          "cultural_fit": "number"
+        },
+        "recommendation": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

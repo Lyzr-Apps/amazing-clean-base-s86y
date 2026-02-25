@@ -1,0 +1,22 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "699ed0cd51e5b19e356ee652",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "rank": "number",
+        "name": "string",
+        "match_score": "number",
+        "matching_skills": ["string"],
+        "missing_skills": ["string"],
+        "experience_alignment": "string",
+        "match_rationale": "string"
+      }
+    ],
+    "analysis_summary": "string",
+    "top_recommendation": "string"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "699ed120b607fe5f33a8a0b0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "candidate_email": "string",
+        "interviewer_email": "string",
+        "date": "string",
+        "time": "string",
+        "duration_minutes": "number",
+        "calendar_event_link": "string",
+        "status": "string"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "string",
+        "subject": "string",
+        "status": "string"
+      }
+    ],
+    "scheduling_summary": "string"
+  }
+}

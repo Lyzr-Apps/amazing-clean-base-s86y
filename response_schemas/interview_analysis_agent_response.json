@@ -1,0 +1,62 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699ed1019285fa16429e5e17",
+  "description": "Analyzes interview conversation transcripts and notes to compile structured, unbiased evaluation reports with scoring across competency dimensions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "overall_score": "number",
+    "competency_scores": {
+      "technical_skills": "number",
+      "communication": "number",
+      "problem_solving": "number",
+      "leadership_potential": "number",
+      "cultural_fit": "number",
+      "domain_expertise": "number"
+    },
+    "key_observations": [
+      {
+        "observation": "string",
+        "evidence": "string",
+        "sentiment": "string"
+      }
+    ],
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "recommendation": "string",
+    "recommendation_justification": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "overall_score": 0,
+    "competency_scores": {
+      "technical_skills": 0,
+      "communication": 0,
+      "problem_solving": 0,
+      "leadership_potential": 0,
+      "cultural_fit": 0,
+      "domain_expertise": 0
+    },
+    "key_observations": [
+      {
+        "observation": "sample string",
+        "evidence": "sample string",
+        "sentiment": "sample string"
+      }
+    ],
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "recommendation_justification": "sample string"
+  }
+}
